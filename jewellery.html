@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RiNat Luxe - Create Account</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body{
+    font-family: 'Georgia', serif;
+    margin: 0;
+    padding: 0;
+    color: #333;
+    background-color: #f8f5f1;
+    min-height: 100vh;
+    position: relative;
+}
+        .background-img {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 0;
+            background: url('background.jpg') center center/cover no-repeat;
+        }
+        .background-overlay {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100vw;
+            height: 100vh;
+            z-index: 1;
+            background: rgba(255,255,255,0.12);
+        }
+        .main-content {
+            position: relative;
+            z-index: 2;
+        }
+
+  a {
+    text-decoration: none;
+    color: #5d4037; 
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #b08968; 
+}   
+   .btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background-color: #5d4037; 
+    color: white;
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 1px;
+    margin-top: 15px;
+    transition: background-color 0.3s;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+}
+   .btn:hover {
+    background-color: #4e342e;
+}
+    .signup-container {
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 0;
+    }
+ .signup-box {
+    background-color: rgba(255,255,255,0.92);
+    padding: 16px 28px;
+    border-radius: 12px;
+    box-shadow: 0 4px 32px rgba(0,0,0,0.18);
+    width: 100%;
+    max-width: 320px;
+    text-align: center;
+    backdrop-filter: blur(2px);
+}
+
+.signup-box h1 {
+    font-size: 2em;
+    color: #b08968; 
+    margin-bottom: 2px;
+}
+ .signup-box h2 {
+    font-size: 1.5em;
+    margin-bottom: 12px;
+    color: #5d4037;
+    font-weight: normal;
+}
+
+.form-group {
+    text-align: left;
+    margin-bottom: 12px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #333;
+    font-size: 0.95em;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    box-sizing: border-box; 
+    font-size: 16px;
+}
+
+.signup-btn {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #b08968; 
+}
+
+.signup-btn:hover {
+    background-color: #a17855;
+}
+
+.login-link, .home-link {
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+footer {
+    background-color: #5d4037;
+    color: white;
+    padding: 15px 0;
+    text-align: center;
+    font-size: 0.85em;
+}
+
+footer p {
+    margin: 0;
+}
+.logo-circle {
+    height: 80px;
+    width: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px solid #b08968;
+    box-shadow: 0 2px 8px rgba(176,137,104,0.12);
+    background: #fff;
+    margin-top: 18px;
+    margin-bottom: 10px;
+}
+    </style>
+</head>
+
+<body class="signuo-body">
+<div class="background-img"></div>
+<div class="background-overlay"></div>
+<div class="main-content">
+<main class="signup-container">
+<div class="signup-box">
+<div style="text-align:center;margin-bottom:18px;">
+  <img src="logo.jpg" alt="RiNat Luxe Logo" class="logo-circle">
+</div>
+<h1>RiNat Luxe✨</h1>
+<h2>Create Your Account</h2>
+  <form action="#" method="POST">
+     <div class="form-group">
+    <label for="name">Full Name</label>
+    <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+    </div> 
+    <div class="form-group">
+    <label for="email">Email Address</label>
+    <input type="email" id="email" name="email" placeholder="you@example.com" required>
+    </div>
+    <div class="form-group">
+    <label for="password">Password</label>
+    <input type="password" id="password" name="password" placeholder="Min 6 characters" required minlength="6">
+    </div> 
+    <button  type="submit" class="btn signup-btn">Register & See Collection</button>
+    </form>
+            
+    <p class="login-link">
+     Already have an account? <a href="#">Log In</a>
+    </p>
+        <p class="home-link">
+            <a href="jewellery1.html" class="btn" style="display:block;margin:20px auto 0;max-width:250px;">See Collection Without Registering</a>
+        </p>
+    </div>
+    </main>
+ 
+    <footer>
+        <p>&copy; 2025 RiNat Luxe. All rights reserved.</p>
+    </footer>          
+<script>
+// Simulate registration and redirect to jewellery1.html
+document.querySelector('form').addEventListener('submit', function(e) {
+    e.preventDefault();
+    window.location.href = 'jewellery1.html';
+});
+</script>
+</body>
+</html>
